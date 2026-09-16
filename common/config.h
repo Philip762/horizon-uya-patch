@@ -40,6 +40,9 @@ typedef struct PatchConfig {
   char dlStyleFlips;
   char enableTeamInfo;
   char preferredGameServer;
+  char controllerDeadzone;
+
+  // Non-serialized config values
   char kothScrollSpeed;
   char kothHillTransparency;
   char kothHillFxId;
